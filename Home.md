@@ -10,4 +10,4 @@ Welcome to the caliber-microservices wiki!
 [Server Side](https://github.com/Revature-1704-Java/caliber-microservices/wiki/Server-Side)
 
 # Developer Guide
-
+[Dev Ops](https://github.com/Revature-1704-Java/caliber-microservices/wiki/Dev-Ops)
