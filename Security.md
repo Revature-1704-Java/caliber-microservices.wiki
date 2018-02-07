@@ -1,4 +1,4 @@
-# Security in Monolith Architecture
+# Security in Monolithic Architecture
 Security is set up using spring security, where every service has access to the Spring Security Context and can validate against it. Notable uses of the Spring Security Context in other parts of the monolith are the @PreAuthorize annotations used in controllers and their methods. isAuthenticated() is a Spring Security method that checks against the context to see if the current user has been assigned an authentication token by the Spring Security Context. The hasAnyRole() method checks against the roles, to see if the current request has been assigned a role in the Spring Security Context.
 
 Unauthenticated requests are redirected to SalesForce Auth, then on a successful authentication, to the index page of Caliber. Authenticated requests are not intercepted, and go directly to the endpoint that they attempt to reach.
