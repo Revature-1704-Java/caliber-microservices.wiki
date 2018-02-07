@@ -7,5 +7,7 @@ Welcome to the caliber-microservices wiki!
 
 [Security](https://github.com/Revature-1704-Java/caliber-microservices/wiki/Security)
 
-# Dev Ops Set Up
+[Server Side](https://github.com/Revature-1704-Java/caliber-microservices/wiki/Server-Side)
+
+# Developer Guide
 
