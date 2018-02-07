@@ -3,7 +3,7 @@ MicroServices are running on Amazon AWS EC2 instance leveraging Jenkins to provi
 ## Overview of EC2 setup for Microservices
 Large ec2 instance with sufficient RAM is required to run the numerous microservices containers. Setup of ec2 should otherwise not change from generic template. Security groups will need to be added based on one's need.
 ### Downloading Docker
-* Install docker on the ec2 use generic package manager of your choice. Most ec2 instances have yum command would be: 
+* Install docker on the ec2 using the generic package manager of your choice. Most ec2 instances have yum command would be: 
 `sudo yum install -y docker`
 * The docker daemon then needs to be started in order to have access to docker commands: 
 `sudo service docker start`
