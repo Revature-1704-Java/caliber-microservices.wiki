@@ -5,5 +5,7 @@ For our project, Swagger was implemented using the [SpringFox framework](http://
 Because we implemented a microservice architecture, Swagger had to be set up a little differently. Each service first generates its own Swagger document. These individual pages are visible at the URL for the service plus (/swagger-ui.html). For example, running Caliber locally, the Swagger document for the address service can be found at localhost:8900/swagger-ui.html. These pages are then registered with Zuul by using their respective URI's and names found in the configuration on GitHub. Zuul pulls these pages into one document where the user can switch between pages using a navigation dropdown at the top of the page. This is found at the URL for Zuul plus (/swagger-ui.html). Running locally, this page is localhost:8081/swagger-ui.html.
 
 These two tutorials were my main source for setting up Swagger and SpringFox for the project
+
 [Monolith or individual service ](http://www.baeldung.com/swagger-2-documentation-for-spring-rest-api)
+
 [Microservice architecture](https://piotrminkowski.wordpress.com/2017/04/14/microservices-api-documentation-with-swagger2/)
