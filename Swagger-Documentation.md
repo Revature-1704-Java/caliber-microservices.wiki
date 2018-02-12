@@ -6,17 +6,6 @@ Because we implemented a microservice architecture, Swagger had to be set up a l
 
 To incorporate Swagger documentation into any future services:
 First add the two SpringFox dependencies to the pom file for the service.
-<dependency>
-    <groupId>io.springfox</groupId>
-		    <artifactId>springfox-swagger2</artifactId>
-		    <version>2.8.0</version>
-		</dependency>
-		
-		<dependency>
-		    <groupId>io.springfox</groupId>
-		    <artifactId>springfox-swagger-ui</artifactId>
-		    <version>2.8.0</version>
-		</dependency>
 Second, copy the SwaggerConfig class from another service.
 Finally, add the URL path to the Zuul DocumentationController Class paths.
 
